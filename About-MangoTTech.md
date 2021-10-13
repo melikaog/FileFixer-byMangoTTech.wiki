@@ -1,4 +1,4 @@
-### Members of MangoTTech
+### **Members**
 
 * Andrei Guevara (andrei.guevara@my.uwi.edu)
 * Jonathan Gray (jonathan.gray@my.uwi.edu)
