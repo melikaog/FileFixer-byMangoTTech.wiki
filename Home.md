@@ -14,3 +14,5 @@
 [Testing and Evaluation](https://github.com/melikaog/FileFixer-byMangoTTech/wiki/Testing-and-Evaluation)
 
 [Videos](https://github.com/melikaog/FileFixer-byMangoTTech/wiki/Videos)
+
+[Group Plagiarism Declaration](https://github.com/melikaog/FileFixer-byMangoTTech/wiki/Group-Plagiarism-Declaration-Form)
