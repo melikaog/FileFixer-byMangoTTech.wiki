@@ -12,3 +12,5 @@
 [Implementation (How to Run)](https://github.com/melikaog/FileFixer-byMangoTTech/wiki/How-to-Run)
 
 [Testing and Evaluation](https://github.com/melikaog/FileFixer-byMangoTTech/wiki/Testing-and-Evaluation)
+
+[Videos](https://github.com/melikaog/FileFixer-byMangoTTech/wiki/Videos)
