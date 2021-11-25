@@ -3,3 +3,6 @@ Welcome to the FileFixer-byMangoTTech wiki!
 [About MangoTTech](https://github.com/melikaog/FileFixer-byMangoTTech/wiki/About-MangoTTech)
 
 [Project Scope](https://github.com/melikaog/FileFixer-byMangoTTech/wiki/Project-Scope-and-Boundaries)
+
+[Analysis](https://github.com/melikaog/FileFixer-byMangoTTech.wiki.git)
+
