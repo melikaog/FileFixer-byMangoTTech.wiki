@@ -6,3 +6,4 @@ Welcome to the FileFixer-byMangoTTech wiki!
 
 [Analysis](https://github.com/melikaog/FileFixer-byMangoTTech.wiki.git)
 
+[Design](https://github.com/melikaog/FileFixer-byMangoTTech.wiki.git)
