@@ -8,6 +8,6 @@ Welcome to the FileFixer-byMangoTTech wiki!
 
 [Design](https://github.com/melikaog/FileFixer-byMangoTTech.wiki.git)
 
-[Implementation (How to Run)](https://github.com/melikaog/FileFixer-byMangoTTech.wiki.git)
+[Implementation (How to Run)](https://github.com/melikaog/FileFixer-byMangoTTech/wiki/How-to-Run)
 
 [Testing and Evaluation](https://github.com/melikaog/FileFixer-byMangoTTech/wiki/Testing-and-Evaluation)
