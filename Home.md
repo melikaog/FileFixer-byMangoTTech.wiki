@@ -1,4 +1,4 @@
-[Testing and Evaluation](https://github.com/melikaog/FileFixer-byMangoTTech.wiki.git)Welcome to the FileFixer-byMangoTTech wiki!
+Welcome to the FileFixer-byMangoTTech wiki!
 
 [About MangoTTech](https://github.com/melikaog/FileFixer-byMangoTTech/wiki/About-MangoTTech)
 
@@ -9,3 +9,5 @@
 [Design](https://github.com/melikaog/FileFixer-byMangoTTech.wiki.git)
 
 [Implementation (How to Run)](https://github.com/melikaog/FileFixer-byMangoTTech.wiki.git)
+
+[Testing and Evaluation](https://github.com/melikaog/FileFixer-byMangoTTech.wiki.git)
