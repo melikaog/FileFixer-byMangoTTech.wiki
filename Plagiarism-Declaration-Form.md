@@ -1,1 +1,0 @@
-[Group plagiarism declaration form](https://drive.google.com/file/d/187WAr7ecAw-yrZlWxzzl0GdAZwEXcTjM/view?usp=sharing)
