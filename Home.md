@@ -1,6 +1,6 @@
 ## Welcome to the FileFixer-byMangoTTech wiki!
 
-Please Use the Menu on the Right for navigation ------->
+Please sse the Pages Menu on the right for navigation ------->
 
 [About MangoTTech](https://github.com/melikaog/FileFixer-byMangoTTech/wiki/About-MangoTTech)
 
